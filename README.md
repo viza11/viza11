@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Victor Zavala
 
-<!--
-**viza11/viza11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Egresado de Ingeniería en Sistemas (UNAH), con certificación en ciberseguridad de Google Cloud y práctica profesional en continuidad de negocios en el sector bancario. Estoy construyendo un portafolio enfocado en arquitectura de seguridad, gestión de riesgos y detección de incidentes.
 
-Here are some ideas to get you started:
+## En qué estoy trabajando
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Arquitectura segura de una app de banca móvil (caso ficticio)
+- Gestión de riesgos y continuidad de ciberseguridad
+- Laboratorio de detección de ataques con Wazuh
+
+## Conocimientos
+
+Ciberseguridad (riesgos, NIST, respuesta a incidentes) · Java, JavaScript, Python, C#, Go · SQL · AWS · Power BI
+
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/victor-zavala-980a92293)
